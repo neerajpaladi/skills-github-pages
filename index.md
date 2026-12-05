@@ -1,4 +1,3 @@
 ---
-title: Welcome to my blog!
+title: About Me!
 ---
-I am Neeraj! Nice to meet you!
